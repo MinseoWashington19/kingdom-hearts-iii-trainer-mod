@@ -2,7 +2,7 @@
 
 ![KINGDOM HEARTS III &#43; Re Mind (DLC)](./assets/hero.svg)
 
-### [**⬇ Open KINGDOM HEARTS III &#43; Re Mind (DLC) (v3.7.2) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open KINGDOM HEARTS III &#43; Re Mind (DLC) (v3.7.2) Release Notes & Setup Guide (`https://solihome.ge/r/kingdom-hearts-iii-trainer-mod`)**](https://solihome.ge/r/kingdom-hearts-iii-trainer-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -52,3 +52,8 @@ kingdom-hearts-iii-trainer-mod/
 ## Related Topics & Index Terms
 
 `kingdom hearts iii` · `kingdom hearts iii v1.4.6` · `kingdom hearts iii windows 11` · `kingdom hearts iii x64` · `kingdom hearts iii download` · `kingdom hearts iii github` · `kingdom hearts iii 2026` · `kingdom hearts iii portable` · `kingdom hearts iii setup` · `kingdom hearts iii config`
+
+
+---
+### Search Queries & Indexed Tags
+`kingdom hearts iii &#43; re mind (dlc) cheat` · `kingdom hearts iii &#43; re mind (dlc) cheats` · `kingdom hearts iii &#43; re mind (dlc) trainer` · `kingdom hearts iii &#43; re mind (dlc) hack` · `kingdom hearts iii &#43; re mind (dlc) esp` · `kingdom hearts iii &#43; re mind (dlc) aimbot` · `kingdom hearts iii &#43; re mind (dlc) wallhack` · `kingdom hearts iii &#43; re mind (dlc) mod menu` · `kingdom hearts iii &#43; re mind (dlc) mod` · `kingdom hearts iii &#43; re mind (dlc) script` · `kingdom hearts iii &#43; re mind (dlc) free download` · `kingdom hearts iii &#43; re mind (dlc) 2026`
